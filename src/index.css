@@ -1,0 +1,388 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display-ar: "Alexandria", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-sans-ar: "IBM Plex Sans Arabic", "Alexandria", system-ui, sans-serif;
+  --font-signature-ar: "Aref Ruqaa", serif;
+  --color-emerald-night: #071F26;
+  --color-emerald-deep: #0F4C5C;
+  --color-copper-gold: #E8A84C;
+  --color-terracotta: #D9533F;
+  --color-terracotta-hover: #BF3E2B;
+  --color-papyrus: #F6E9D7;
+  --color-ink: #14272D;
+  --color-ink-muted: #4B6068;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans-ar);
+    background-color: #071F26;
+    color: #14272D;
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #071F26;
+    color: #14272D;
+  }
+
+  h1, h2, h3, .font-literary, .font-display {
+    font-family: var(--font-display-ar);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #E8A84C;
+    outline-offset: 2px;
+  }
+}
+
+.font-display,
+.font-literary {
+  font-family: var(--font-display-ar);
+}
+
+.font-ui {
+  font-family: var(--font-sans-ar);
+}
+
+.font-signature-ar {
+  font-family: var(--font-signature-ar);
+}
+
+html[lang='en'] .font-signature-ar {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* =========================================================
+   FROSTED EMERALD-COPPER GLASS CHROME (Original Egyptian Palette)
+   ========================================================= */
+.glass-bar {
+  background: linear-gradient(
+      155deg,
+      rgba(244, 217, 174, 0.14),
+      rgba(15, 76, 92, 0.04) 70%
+    ),
+    rgba(8, 36, 44, 0.86);
+  border: 1px solid rgba(232, 168, 76, 0.28);
+  box-shadow: inset 0 1px rgba(255, 244, 224, 0.16),
+    0 12px 36px rgba(4, 18, 22, 0.46);
+  -webkit-backdrop-filter: blur(22px) saturate(135%);
+  backdrop-filter: blur(22px) saturate(135%);
+}
+
+.glass-rail {
+  background: linear-gradient(
+      160deg,
+      rgba(244, 217, 174, 0.15),
+      rgba(15, 76, 92, 0.04) 72%
+    ),
+    rgba(8, 36, 44, 0.86);
+  border: 1px solid rgba(232, 168, 76, 0.28);
+  box-shadow: inset 0 1px rgba(255, 244, 224, 0.15),
+    0 8px 26px rgba(4, 18, 22, 0.44);
+  -webkit-backdrop-filter: blur(18px) saturate(130%);
+  backdrop-filter: blur(18px) saturate(130%);
+}
+
+.glass-panel {
+  background: linear-gradient(
+      155deg,
+      rgba(255, 240, 214, 0.11),
+      rgba(255, 255, 255, 0.02) 68%
+    ),
+    rgba(13, 41, 48, 0.62);
+  border: 1px solid rgba(232, 198, 148, 0.22);
+  box-shadow: inset 0 1px rgba(255, 244, 224, 0.12),
+    0 10px 30px rgba(4, 18, 22, 0.28);
+  -webkit-backdrop-filter: blur(16px) saturate(125%);
+  backdrop-filter: blur(16px) saturate(125%);
+}
+
+/* =========================================================
+   DISTINCT EGYPTIAN BLENDED MULTI-COLOR GRADIENTS
+   (Mediterranean Emerald-Teal · Burnished Copper · Terracotta · Espresso · Papyrus-Mint)
+   ========================================================= */
+.band-hero {
+  background: radial-gradient(
+      ellipse at 26% 48%,
+      rgba(232, 168, 76, 0.28) 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 74% 36%,
+      #125969 0%,
+      #0c3a46 42%,
+      #072028 76%,
+      #0a272d 100%
+    );
+}
+
+.band-bio {
+  background: radial-gradient(
+      ellipse at 82% 28%,
+      rgba(217, 83, 63, 0.2) 0%,
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 18% 76%,
+      rgba(232, 168, 76, 0.18) 0%,
+      transparent 50%
+    ),
+    linear-gradient(180deg, #0a272d 0%, #103b3e 42%, #193637 78%, #1d2729 100%);
+}
+
+.band-works {
+  background: radial-gradient(
+      ellipse at 85% 24%,
+      rgba(22, 138, 134, 0.28) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 15% 82%,
+      rgba(232, 168, 76, 0.24) 0%,
+      transparent 52%
+    ),
+    linear-gradient(180deg, #1d2729 0%, #24211f 48%, #2e221c 84%, #271a18 100%);
+}
+
+.band-awards {
+  background: radial-gradient(
+      ellipse at 22% 30%,
+      rgba(240, 185, 77, 0.25) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 82% 76%,
+      rgba(217, 83, 63, 0.28) 0%,
+      transparent 52%
+    ),
+    linear-gradient(180deg, #271a18 0%, #411f1d 45%, #4b261e 78%, #242426 100%);
+}
+
+.band-events {
+  background: radial-gradient(
+      ellipse at 78% 26%,
+      rgba(232, 148, 74, 0.24) 0%,
+      transparent 52%
+    ),
+    radial-gradient(
+      ellipse at 18% 82%,
+      rgba(20, 128, 132, 0.3) 0%,
+      transparent 50%
+    ),
+    linear-gradient(180deg, #242426 0%, #133840 52%, #123e42 100%);
+}
+
+.band-books {
+  background: radial-gradient(
+      ellipse at 16% 24%,
+      rgba(236, 184, 112, 0.56) 0%,
+      transparent 52%
+    ),
+    radial-gradient(
+      ellipse at 86% 78%,
+      rgba(124, 194, 184, 0.52) 0%,
+      transparent 54%
+    ),
+    linear-gradient(135deg, #f6e8d4 0%, #f1e6db 50%, #dceee9 100%);
+}
+
+.band-workshops {
+  background: radial-gradient(
+      ellipse at 22% 28%,
+      rgba(232, 168, 76, 0.24) 0%,
+      transparent 52%
+    ),
+    radial-gradient(
+      ellipse at 82% 76%,
+      rgba(16, 134, 138, 0.34) 0%,
+      transparent 50%
+    ),
+    linear-gradient(180deg, #0d2f34 0%, #124445 52%, #1d2d2f 100%);
+}
+
+.band-talents {
+  background: radial-gradient(
+      ellipse at 84% 24%,
+      rgba(217, 83, 63, 0.28) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 16% 78%,
+      rgba(232, 168, 76, 0.24) 0%,
+      transparent 50%
+    ),
+    linear-gradient(180deg, #1d2d2f 0%, #34221f 52%, #1c1a1b 100%);
+}
+
+.band-footer {
+  background: radial-gradient(
+      ellipse at 22% 28%,
+      rgba(18, 108, 114, 0.44) 0%,
+      transparent 58%
+    ),
+    radial-gradient(
+      ellipse at 82% 76%,
+      rgba(217, 83, 63, 0.22) 0%,
+      transparent 54%
+    ),
+    linear-gradient(180deg, #1c1a1b 0%, #07181d 100%);
+}
+
+.band-extended-page {
+  background: radial-gradient(
+      ellipse at 14% 12%,
+      rgba(236, 184, 112, 0.42) 0%,
+      transparent 44%
+    ),
+    radial-gradient(
+      ellipse at 86% 24%,
+      rgba(130, 196, 188, 0.44) 0%,
+      transparent 46%
+    ),
+    radial-gradient(
+      ellipse at 50% 88%,
+      rgba(226, 174, 158, 0.34) 0%,
+      transparent 52%
+    ),
+    linear-gradient(160deg, #f6ead8 0%, #f1e8e0 48%, #dfeeea 100%);
+}
+
+/* Subtle Egyptian copper-gold divider */
+.egyptian-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(232, 168, 76, 0.5) 25%,
+    rgba(118, 214, 206, 0.45) 50%,
+    rgba(232, 168, 76, 0.5) 75%,
+    transparent 100%
+  );
+}
+
+.warm-input {
+  background-color: #ffffff;
+  border: 1px solid #d9cbb7;
+  color: #14272d;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.warm-input:focus {
+  border-color: #0f6e75;
+  box-shadow: 0 0 0 3px rgba(15, 110, 117, 0.16);
+  outline: none;
+}
+
+.warm-input::placeholder {
+  color: #77888e;
+}
+
+/* Real photographic cutout sticker with crisp luminous outline & depth */
+.photo-sticker-shadow {
+  filter: drop-shadow(0 0 2px rgba(255, 250, 240, 0.94))
+    drop-shadow(0 0 6px rgba(232, 168, 76, 0.44))
+    drop-shadow(0 24px 36px rgba(4, 16, 20, 0.58));
+}
+
+/* =========================================================
+   3D FLIP CARD FOR AWARD TROPHIES (Hover + Click/Tap)
+   ========================================================= */
+.flip-card {
+  perspective: 1100px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flip-card:hover .flip-card-inner,
+.flip-card.is-flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/* Smooth continuous rightward conveyor marquee */
+@keyframes marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-right 58s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track-books {
+  display: flex;
+  width: max-content;
+  animation: marquee-right 34s linear infinite;
+  will-change: transform;
+}
+
+.marquee-container:hover .marquee-track,
+.marquee-container:hover .marquee-track-books {
+  animation-play-state: paused;
+}
+
+/* Refined scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #071f26;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1b5c64;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e8a84c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .marquee-track-books {
+    animation: none !important;
+  }
+  .flip-card-inner {
+    transition-duration: 0.01ms !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
